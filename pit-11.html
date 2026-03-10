@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Formularz PIT-11(29)</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .section { margin-bottom: 20px; border: 1px solid #ccc; padding: 10px; }
+        .field { margin-bottom: 10px; }
+        .field label { display: block; font-weight: bold; }
+        .checkbox-group { display: flex; flex-direction: column; }
+        input[type="text"], input[type="number"], input[type="date"] { width: 100%; padding: 5px; }
+        table { width: 100%; border-collapse: collapse; }
+        table th, table td { border: 1px solid #ccc; padding: 5px; text-align: left; }
+    </style>
+</head>
+<body>
+    <h1>Formularz PIT-11(29)</h1>
+    <form id="pit11-form">
+
+        <!-- A. MIEJSCE I CEL SKŁADANIA INFORMACJI -->
+        <div class="section">
+            <h2>A. MIEJSCE I CEL SKŁADANIA INFORMACJI</h2>
+            <div class="field">
+                <label for="field6">6. Urząd skarbowy, do którego adresowana jest informacja</label>
+                <input type="text" id="field6" name="field6">
+            </div>
+            <div class="field">
+                <label>7. Cel złożenia formularza</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="field7" value="1"> 1. złożenie informacji</label>
+                    <label><input type="checkbox" name="field7" value="2"> 2. korekta informacji</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- B. DANE IDENTYFIKACYJNE SKŁADAJĄCEGO -->
+        <div class="section">
+            <h2>B. DANE IDENTYFIKACYJNE SKŁADAJĄCEGO</h2>
+            <div class="field">
+                <label>8. Rodzaj składającego</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="field8" value="1"> 1. składający niebędący osobą fizyczną</label>
+                    <label><input type="checkbox" name="field8" value="2"> 2. osoba fizyczna</label>
+                </div>
+            </div>
+            <div class="field">
+                <label for="field9">9. Nazwa pełna (dla nie-osoby fizycznej)</label>
+                <input type="text" id="field9" name="field9">
+            </div>
+            <div class="field">
+                <label for="field10">10. Nazwisko, pierwsze imię, data urodzenia (dla osoby fizycznej)</label>
+                <input type="text" id="field10" name="field10">
+            </div>
+        </div>
+
+        <!-- C. DANE IDENTYFIKACYJNE I ADRES ZAMIESZKANIA PODATNIKA -->
+        <div class="section">
+            <h2>C. DANE IDENTYFIKACYJNE I ADRES ZAMIESZKANIA PODATNIKA</h2>
+            <div class="field">
+                <label>11. Rodzaj obowiązku podatkowego podatnika</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="field11" value="1"> 1. nieograniczony obowiązek podatkowy (rezydent)</label>
+                    <label><input type="checkbox" name="field11" value="2"> 2. ograniczony obowiązek podatkowy (nierezydent)</label>
+                </div>
+            </div>
+            <div class="field">
+                <label for="field12">12. Identyfikator podatkowy NIP / numer PESEL</label>
+                <input type="text" id="field12" name="field12">
+            </div>
+            <div class="field">
+                <label for="field13">13. Zagraniczny numer identyfikacyjny podatnika</label>
+                <input type="text" id="field13" name="field13">
+            </div>
+            <div class="field">
+                <label for="field14">14. Rodzaj numeru identyfikacyjnego</label>
+                <input type="text" id="field14" name="field14">
+            </div>
+            <div class="field">
+                <label for="field15">15. Kraj wydania numeru identyfikacyjnego</label>
+                <input type="text" id="field15" name="field15">
+            </div>
+            <div class="field">
+                <label for="field16">16. Nazwisko</label>
+                <input type="text" id="field16" name="field16">
+            </div>
+            <div class="field">
+                <label for="field17">17. Pierwsze imię</label>
+                <input type="text" id="field17" name="field17">
+            </div>
+            <div class="field">
+                <label for="field18">18. Data urodzenia (dzień-miesiąc-rok)</label>
+                <input type="date" id="field18" name="field18">
+            </div>
+            <div class="field">
+                <label for="field19">19. Kraj</label>
+                <input type="text" id="field19" name="field19">
+            </div>
+            <div class="field">
+                <label for="field20">20. Województwo</label>
+                <input type="text" id="field20" name="field20">
+            </div>
+            <div class="field">
+                <label for="field21">21. Powiat</label>
+                <input type="text" id="field21" name="field21">
+            </div>
+            <div class="field">
+                <label for="field22">22. Gmina</label>
+                <input type="text" id="field22" name="field22">
+            </div>
+            <div class="field">
+                <label for="field23">23. Ulica</label>
+                <input type="text" id="field23" name="field23">
+            </div>
+            <div class="field">
+                <label for="field24">24. Nr domu</label>
+                <input type="text" id="field24" name="field24">
+            </div>
+            <div class="field">
+                <label for="field25">25. Nr lokalu</label>
+                <input type="text" id="field25" name="field25">
+            </div>
+            <div class="field">
+                <label for="field26">26. Miejscowość</label>
+                <input type="text" id="field26" name="field26">
+            </div>
+            <div class="field">
+                <label for="field27">27. Kod pocztowy</label>
+                <input type="text" id="field27" name="field27">
+            </div>
+        </div>
+
+        <!-- D. INFORMACJA O KOSZTACH UZYSKANIA PRZYCHODU Z TYTUŁU STOSUNKU SŁUŻBOWEGO... -->
+        <div class="section">
+            <h2>D. INFORMACJA O KOSZTACH UZYSKANIA PRZYCHODU...</h2>
+            <div class="field">
+                <label>28. Koszty uzyskania przychodów... (zaznaczyć właściwy kwadrat)</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="field28" value="1"> 1. z jednego stosunku pracy...</label>
+                    <label><input type="checkbox" name="field28" value="2"> 2. z więcej niż jednego...</label>
+                    <label><input type="checkbox" name="field28" value="3"> 3. z jednego stosunku pracy... podwyższone...</label>
+                    <label><input type="checkbox" name="field28" value="4"> 4. z więcej niż jednego... podwyższone...</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- E. DOCHODY PODATNIKA, POBRANE ZALICZKI... -->
+        <div class="section">
+            <h2>E. DOCHODY PODATNIKA, POBRANE ZALICZKI ORAZ POBRANE SKŁADKI NA UBEZPIECZENIA SPOŁECZNE</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Źródła przychodów</th>
+                        <th>Przychód (zł, gr)</th>
+                        <th>Koszty uzyskania przychodów (zł, gr)</th>
+                        <th>Dochód (b-c) (zł, gr)</th>
+                        <th>Dochód zwolniony od podatku (zł, gr)</th>
+                        <th>Zaliczka pobrana przez płatnika (zł)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Wiersz 1 -->
+                    <tr>
+                        <td>1. Należności ze stosunku: pracy... (poz. 29-35)</td>
+                        <td><input type="text" name="field29"></td>
+                        <td><input type="text" name="field30"></td>
+                        <td><input type="text" name="field31"></td>
+                        <td><input type="text" name="field32"></td>
+                        <td><input type="text" name="field33"></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><input type="text" name="field34"></td>
+                        <td><input type="text" name="field35"></td>
+                        <td colspan="3"></td>
+                    </tr>
+                    <!-- Wiersz 2 -->
+                    <tr>
+                        <td>2. Należności... do 26. roku życia (poz. 36-42)</td>
+                        <td><input type="text" name="field36"></td>
+                        <td><input type="text" name="field37"></td>
+                        <td><input type="text" name="field38"></td>
+                        <td><input type="text" name="field39"></td>
+                        <td><input type="text" name="field40"></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><input type="text" name="field41"></td>
+                        <td><input type="text" name="field42"></td>
+                        <td colspan="3"></td>
+                    </tr>
+                    <!-- Wiersz 3 -->
+                    <tr>
+                        <td>3. Należności... od ukończenia wieku emerytalnego (poz. 43-49)</td>
+                        <td><input type="text" name="field43"></td>
+                        <td><input type="text" name="field44"></td>
+                        <td><input type="text" name="field45"></td>
+                        <td><input type="text" name="field46"></td>
+                        <td><input type="text" name="field47"></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><input type="text" name="field48"></td>
+                        <td><input type="text" name="field49"></td>
+                        <td colspan="3"></td>
+                    </tr>
+                    <!-- Wiersz 4 -->
+                    <tr>
+                        <td>4. Emerytury – renty zagraniczne (poz. 50-53)</td>
+                        <td><input type="text" name="field50"></td>
+                        <td colspan="4"></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td><input type="text" name="field51"></td>
+                        <td><input type="text" name="field52"></td>
+                        <td><input type="text" name="field53"></td>
+                        <td colspan="2"></td>
+                    </tr>
+                    <!-- Kontynuuj dla pozostałych wierszy 5-15 -->
+                    <tr>
+                        <td>5. Działalność wykonywana osobiście... (poz. 54-57)</td>
+                        <td><input type="text" name="field54"></td>
+                        <td><input type="text" name="field55"></td>
+                        <td><input type="text" name="field56"></td>
+                        <td><input type="text" name="field57"></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>6. Należności z tytułu umowy zlecenia... (poz. 58-61)</td>
+                        <td><input type="text" name="field58"></td>
+                        <td><input type="text" name="field59"></td>
+                        <td><input type="text" name="field60"></td>
+                        <td><input type="text" name="field61"></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>7. Należności... do 26. roku życia (poz. 62-65)</td>
+                        <td><input type="text" name="field62"></td>
+                        <td><input type="text" name="field63"></td>
+                        <td><input type="text" name="field64"></td>
+                        <td><input type="text" name="field65"></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>8. Należności... od ukończenia wieku emerytalnego (poz. 66-69)</td>
+                        <td><input type="text" name="field66"></td>
+                        <td><input type="text" name="field67"></td>
+                        <td><input type="text" name="field68"></td>
+                        <td><input type="text" name="field69"></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>9. Prawa autorskie... (poz. 70-74)</td>
+                        <td><input type="text" name="field70"></td>
+                        <td><input type="text" name="field71"></td>
+                        <td><input type="text" name="field72"></td>
+                        <td><input type="text" name="field73"></td>
+                        <td><input type="text" name="field74"></td>
+                    </tr>
+                    <tr>
+                        <td>10. Należności z tytułu praktyk... (poz. 75-77)</td>
+                        <td><input type="text" name="field75"></td>
+                        <td><input type="text" name="field76"></td>
+                        <td><input type="text" name="field77"></td>
+                        <td colspan="2"></td>
+                    </tr>
+                    <tr>
+                        <td>11. Należności... do 26. roku życia (poz. 78-80)</td>
+                        <td><input type="text" name="field78"></td>
+                        <td><input type="text" name="field79"></td>
+                        <td><input type="text" name="field80"></td>
+                        <td colspan="2"></td>
+                    </tr>
+                    <tr>
+                        <td>12. Zasiłki macierzyńskie... (poz. 81-83)</td>
+                        <td><input type="text" name="field81"></td>
+                        <td><input type="text" name="field82"></td>
+                        <td><input type="text" name="field83"></td>
+                        <td colspan="2"></td>
+                    </tr>
+                    <tr>
+                        <td>13. Zasiłki macierzyńskie... do 26. roku życia (poz. 84-86)</td>
+                        <td><input type="text" name="field84"></td>
+                        <td><input type="text" name="field85"></td>
+                        <td><input type="text" name="field86"></td>
+                        <td colspan="2"></td>
+                    </tr>
+                    <tr>
+                        <td>14. Zasiłki macierzyńskie... od ukończenia wieku emerytalnego (poz. 87-89)</td>
+                        <td><input type="text" name="field87"></td>
+                        <td><input type="text" name="field88"></td>
+                        <td><input type="text" name="field89"></td>
+                        <td colspan="2"></td>
+                    </tr>
+                    <tr>
+                        <td>15. Inne źródła (poz. 90-94)</td>
+                        <td><input type="text" name="field90"></td>
+                        <td><input type="text" name="field91"></td>
+                        <td><input type="text" name="field92"></td>
+                        <td><input type="text" name="field93"></td>
+                        <td><input type="text" name="field94"></td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="field">
+                <label for="field95">95. Składki na ubezpieczenia społeczne... (zł, gr)</label>
+                <input type="text" id="field95" name="field95">
+            </div>
+            <div class="field">
+                <label for="field96">96. Składki na ubezpieczenia społeczne... (zł, gr)</label>
+                <input type="text" id="field96" name="field96">
+            </div>
+            <div class="field">
+                <label for="field97">97. Składki na ubezpieczenia społeczne... (zł, gr)</label>
+                <input type="text" id="field97" name="field97">
+            </div>
+        </div>
+
+        <!-- F. INFORMACJA O WYSOKOŚCI PRZYCHODÓW... -->
+        <div class="section">
+            <h2>F. INFORMACJA O WYSOKOŚCI PRZYCHODÓW...</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Rodzaj przychodu</th>
+                        <th>Przychód (zł, gr)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Wynagrodzenie z tytułu umowy o pomocy przy zbiorach (poz. 98)</td>
+                        <td><input type="text" name="field98"></td>
+                    </tr>
+                    <tr>
+                        <td>poz. 99</td>
+                        <td><input type="text" name="field99"></td>
+                    </tr>
+                    <tr>
+                        <td>poz. 100</td>
+                        <td><input type="text" name="field100"></td>
+                    </tr>
+                    <tr>
+                        <td>poz. 101</td>
+                        <td><input type="text" name="field101"></td>
+                    </tr>
+                    <tr>
+                        <td>poz. 102</td>
+                        <td><input type="text" name="field102"></td>
+                    </tr>
+                    <tr>
+                        <td>poz. 103</td>
+                        <td><input type="text" name="field103"></td>
+                    </tr>
+                    <tr>
+                        <td>poz. 104</td>
+                        <td><input type="text" name="field104"></td>
+                    </tr>
+                    <tr>
+                        <td>Razem (poz. 105)</td>
+                        <td><input type="text" name="field105"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- G. INFORMACJA O PRZYCHODACH ZWOLNIONYCH... -->
+        <div class="section">
+            <h2>G. INFORMACJA O PRZYCHODACH ZWOLNIONYCH...</h2>
+            <div class="field">
+                <label for="field106">106. Przychody z tytułu stypendium... (zł, gr)</label>
+                <input type="text" id="field106" name="field106">
+            </div>
+            <div class="field">
+                <label for="field107">107. Przychody otrzymywane z zagranicy... (zł, gr)</label>
+                <input type="text" id="field107" name="field107">
+            </div>
+            <div class="field">
+                <label for="field108">108. Przychody pochodzące ze środków... (zł, gr)</label>
+                <input type="text" id="field108" name="field108">
+            </div>
+            <div class="field">
+                <label for="field109">109. Przychody ze stosunku pracy... art. 21 ust. 1 pkt 148 (zł, gr)</label>
+                <input type="text" id="field109" name="field109">
+            </div>
+            <div class="field">
+                <label for="field110">110. w tym: przychody ze stosunku pracy... (zł, gr)</label>
+                <input type="text" id="field110" name="field110">
+            </div>
+            <div class="field">
+                <label for="field111">111. przychody z umów zlecenia (zł, gr)</label>
+                <input type="text" id="field111" name="field111">
+            </div>
+            <div class="field">
+                <label for="field112">112. przychody z tytułu praktyk... (zł, gr)</label>
+                <input type="text" id="field112" name="field112">
+            </div>
+            <div class="field">
+                <label for="field113">113. przychody z zasiłków macierzyńskich (zł, gr)</label>
+                <input type="text" id="field113" name="field113">
+            </div>
+            <div class="field">
+                <label for="field114">114. Przychody ze stosunku pracy... art. 21 ust. 1 pkt 152-154 (zł, gr)</label>
+                <input type="text" id="field114" name="field114">
+            </div>
+            <div class="field">
+                <label for="field115">115. w tym: przychody ze stosunku pracy... (zł, gr)</label>
+                <input type="text" id="field115" name="field115">
+            </div>
+            <div class="field">
+                <label for="field116">116. przychody z umów zlecenia (zł, gr)</label>
+                <input type="text" id="field116" name="field116">
+            </div>
+            <div class="field">
+                <label for="field117">117. przychody z zasiłków macierzyńskich (zł, gr)</label>
+                <input type="text" id="field117" name="field117">
+            </div>
+            <div class="field">
+                <label>Rodzaj przychodu zwolnionego (poz. 118-120)</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="field118" value="118"> 118. art. 21 ust. 1 pkt 152 ustawy</label>
+                    <label><input type="checkbox" name="field119" value="119"> 119. art. 21 ust. 1 pkt 153 ustawy</label>
+                    <label><input type="checkbox" name="field120" value="120"> 120. art. 21 ust. 1 pkt 154 ustawy</label>
+                </div>
+            </div>
+            <div class="field">
+                <label>121. Do niniejszej informacji dołączono informację PIT-R</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="field121" value="1"> 1. tak</label>
+                    <label><input type="checkbox" name="field121" value="2"> 2. nie</label>
+                </div>
+            </div>
+            <div class="field">
+                <label for="field122">122. Składki na ubezpieczenie zdrowotne... (zł, gr)</label>
+                <input type="text" id="field122" name="field122">
+            </div>
+            <div class="field">
+                <label for="field123">123. Składki członkowskie na rzecz związków... (zł, gr)</label>
+                <input type="text" id="field123" name="field123">
+            </div>
+        </div>
+
+        <!-- H. PODPIS PŁATNIKA... -->
+        <div class="section">
+            <h2>H. PODPIS PŁATNIKA...</h2>
+            <div class="field">
+                <label for="field124">124. Imię, nazwisko, podpis albo nadruk...</label>
+                <input type="text" id="field124" name="field124">
+            </div>
+        </div>
+
+        <!-- I. PODPIS OSOBY UPOWAŻNIONEJ... -->
+        <div class="section">
+            <h2>I. PODPIS OSOBY UPOWAŻNIONEJ...</h2>
+            <div class="field">
+                <label for="field125">125. Imię, nazwisko, podpis albo nadruk...</label>
+                <input type="text" id="field125" name="field125">
+            </div>
+        </div>
+
+        <button type="submit">Wyślij</button>
+    </form>
+</body>
+</html>
